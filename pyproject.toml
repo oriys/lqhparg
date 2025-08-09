@@ -1,0 +1,15 @@
+[project]
+name = "lqhparg"
+version = "0.1.0"
+description = "a tiny project for graphql learning"
+requires-python = ">=3.13"
+dependencies = []
+strict = true
+
+[dependency-groups]
+dev = [
+    "mypy>=1.17.1",
+    "pre-commit>=4.2.0",
+    "pytest>=8.4.1",
+    "ruff>=0.12.8",
+]
